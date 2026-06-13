@@ -1,0 +1,93 @@
+<!-- <!DOCTYPE html> : Declares the document as HTML5 -->
+
+<!-- <html> : Root element that contains the entire webpage -->
+
+<!-- <head> : Contains CSS, metadata, and page information -->
+
+<!-- <style> : Used to write internal CSS -->
+
+<!-- .container : CSS class for the grid container -->
+
+<!-- display: grid : Converts the element into a grid container -->
+
+<!-- grid-template-columns : Defines the number and size of columns -->
+
+<!-- repeat(3, 1fr) : Creates 3 equal-width columns -->
+
+<!-- gap : Adds space between grid items -->
+
+<!-- .box : Common CSS class applied to all boxes -->
+
+<!-- background : Sets the background color -->
+
+<!-- padding : Adds space inside the element -->
+
+<!-- text-align : Aligns text horizontally -->
+
+<!-- .box1 : CSS class applied only to Box 1 -->
+
+<!-- grid-column : Controls how many columns an item occupies -->
+
+<!-- span 2 : Makes the item occupy 2 columns -->
+
+<!-- <body> : Contains all visible webpage content -->
+
+<!-- <div> : Generic container element -->
+
+<!-- class="container" : Applies the grid container styles -->
+
+<!-- class="box" : Applies common box styles -->
+
+<!-- class="box box1" : Applies both box and box1 styles -->
+
+<!-- Box 1 : Grid item spanning 2 columns -->
+
+<!-- Box 2, Box 3, Box 4, Box 5 : Normal grid items occupying 1 column each -->
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+/* Make the parent a grid container */
+.container{
+    display: grid;
+
+    /* Create 3 equal-width columns */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Space between grid items */
+    gap: 10px;
+}
+
+/* Common style for all boxes */
+.box{
+    background: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Box 1 occupies 2 columns instead of 1 */
+.box1{
+    grid-column: span 2;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Grid Container -->
+<div class="container">
+
+    <!-- Takes 2 columns -->
+    <div class="box box1">Box 1</div>
+
+    <!-- Normal grid items (1 column each) -->
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+    <div class="box">Box 5</div>
+
+</div>
+
+</body>
+</html>

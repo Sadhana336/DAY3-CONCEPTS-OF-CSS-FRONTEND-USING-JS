@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Supports special characters -->
+    <meta charset="UTF-8">
+
+    <!-- Makes page responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title -->
+    <title>Mouse Events Demo</title>
+</head>
+<body>
+
+    <!-- onclick : Triggered when button is clicked once -->
+    <button onclick="fun()">Click</button>
+
+    <!-- ondblclick : Triggered when button is double-clicked -->
+    <button ondblclick="fun()">Double Click</button>
+
+    <!-- 
+        onmouseover : Triggered when mouse pointer enters the element
+        
+        Why use div?
+        div provides a larger area for testing mouse events.
+        Mouse events can be attached to any element, but div is commonly used
+        because it is a simple container.
+    -->
+    <div onmouseover="fun()">Mouse Over</div>
+
+    <!-- onmouseout : Triggered when mouse pointer leaves the element -->
+    <div onmouseout="fun()">Mouse Out</div>
+
+    <!-- onmousedown : Triggered when mouse button is pressed -->
+    <div onmousedown="fun()">Mouse Down</div>
+
+    <!-- onmouseup : Triggered when mouse button is released -->
+    <div onmouseup="fun()">Mouse Up</div>
+
+    <!-- onmousemove : Triggered when mouse moves inside the element -->
+    <div onmousemove="fun()">Mouse Move</div>
+
+    <script>
+
+        /* Reusable function called by all events */
+        function fun(){
+
+            /* Displays a popup message */
+            alert("Event Triggered");
+        }
+
+    </script>
+    
+
+</body>
+</html>

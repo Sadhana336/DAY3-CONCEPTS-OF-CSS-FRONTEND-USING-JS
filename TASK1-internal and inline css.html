@@ -1,0 +1,205 @@
+<!-- <!DOCTYPE html> : Declares the document as HTML5 -->
+
+<!-- <html> : Root element of the webpage -->
+
+<!-- <head> : Contains metadata, title, and CSS -->
+
+<!-- <style> : Used to write internal CSS -->
+
+<!-- header : Defines the top section of the webpage -->
+
+<!-- footer : Defines the bottom section of the webpage -->
+
+<!-- background-color : Sets background color -->
+
+<!-- font-family : Sets text font -->
+
+<!-- font-size : Sets text size -->
+
+<!-- text-align : Aligns text horizontally -->
+
+<!-- form input : Applies styles to all input fields inside a form -->
+
+<!-- margin : Adds space outside an element -->
+
+<!-- width : Sets element width -->
+
+<!-- border-radius : Creates rounded corners -->
+
+<!-- border-color : Sets border color -->
+
+<!-- padding : Adds space inside an element -->
+
+<!-- label : Displays text describing an input field -->
+
+<!-- <meta charset="UTF-8"> : Supports special characters -->
+
+<!-- <meta name="viewport"> : Makes page responsive on mobile devices -->
+
+<!-- <title> : Sets browser tab title -->
+
+<!-- <body> : Contains all visible webpage content -->
+
+<!-- bgcolor : Sets page background color (deprecated) -->
+
+<!-- text : Sets text color (deprecated) -->
+
+<!-- <header> : Displays showroom welcome message -->
+
+<!-- <div> : Generic container used for layout -->
+
+<!-- position:fixed : Keeps background fixed on screen -->
+
+<!-- top,left : Positions element at top-left corner -->
+
+<!-- width:100% : Takes full screen width -->
+
+<!-- height:100% : Takes full screen height -->
+
+<!-- background-image : Sets background image -->
+
+<!-- background-repeat:no-repeat : Prevents image repetition -->
+
+<!-- background-position:center : Centers image -->
+
+<!-- background-size:cover : Makes image cover entire screen -->
+
+<!-- filter:blur(6px) : Applies blur effect -->
+
+<!-- z-index:-1 : Sends element behind all content -->
+
+<!-- <center> : Centers content horizontally (deprecated) -->
+
+<!-- <p> : Paragraph -->
+
+<!-- font-family:Arial : Sets paragraph font -->
+
+<!-- <i> : Makes text italic -->
+
+<!-- <form> : Creates a form to collect user input -->
+
+<!-- <h2> : Subheading -->
+
+<!-- <label> : Label for an input field -->
+
+<!-- <input> : Accepts user input -->
+
+<!-- type="text" : Text input field -->
+
+<!-- placeholder : Displays hint text -->
+
+<!-- type="date" : Date picker -->
+
+<!-- type="number" : Numeric input field -->
+
+<!-- <br> : Line break -->
+
+<!-- <select> : Creates a drop-down list -->
+
+<!-- <option> : Defines an item in a drop-down list -->
+
+<!-- value : Value submitted when selected -->
+
+<!-- <button> : Creates a clickable button -->
+
+<!-- Submit button : Sends form data -->
+
+<!-- <footer> : Displays closing message at the bottom -->
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+      header,footer{
+        background-color: lavender;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size:medium;
+        text-align:center;
+      }
+      h2{
+        text-align: center;
+        color:rgb(8, 8, 12);
+      }
+      form input{
+            margin:5px;
+            width:250px;
+            border-radius:20px;
+            border-color: antiquewhite;
+           
+            border-width:10px;
+            padding:5px;
+      }
+      label{
+        color:black;
+        
+      }
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body bgcolor="white" text="black">
+    <header>Royal enfield showroom welcomes you!!🎀</header>
+    
+    
+    <!-- Background Image Layer -->
+<!-- Background Image Layer -->
+<div style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('bike3.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    filter: blur(6px);
+    z-index: -1;
+"></div>    <center>
+    <p style="font-family:Arial;font-size:20px;"><i>WELCOME TO BIKE REGISTRATION PAGE</i></p>
+    </center>
+    <center>
+    <form>
+        
+        <h2>Bike Registration Form</h2>
+
+    <label >Owner Name:</label><br>
+    <input type="text" placeholder="Enter owner name"><br><br>
+    <label >DOB:</label><br>
+    <input type="date" placeholder="Enter Y/M/D"><br><br>
+    <label >Email:</label><br>
+    <input type="text" placeholder="Enter mail id"><br><br>
+   
+<label >Contact number:</label><br>
+<select >
+    <option value="+91">🇮🇳 +91 (India)</option>
+    <option value="+1">🇺🇸 +1 (USA)</option>
+    <option value="+44">🇬🇧 +44 (UK)</option>
+    <option value="+61">🇦🇺 +61 (Australia)</option>
+    <option value="+971">🇦🇪 +971 (UAE)</option>
+    <option value="+65">🇸🇬 +65 (Singapore)</option>
+    <option value="+81">🇯🇵 +81 (Japan)</option>
+</select>
+
+    <input type="number" placeholder="Enter number"><br><br>
+
+
+    <label >Address:</label><br>
+    <input type="text" placeholder="Enter current address"><br><br>
+    
+    <button onclick="c()">Submit</button>
+    <script>
+        function c(){
+            alert("submitted");
+        }
+    </script>
+    <br>
+    </form>
+    </center>
+    <br>
+    <footer>
+        Every Journey Begins with the Right Bike;)
+    </footer>
+</body>
+</html>
